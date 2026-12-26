@@ -1,8 +1,33 @@
 # LabVIEW Experiment Control
 
-A LabVIEW VI for running gas-flow experiments from one front panel. It combines:
+A LabVIEW program for gas-flow experiments, built for modulation excitation
+spectroscopy (MES) in heterogeneous catalysis. It controls the mass flow
+controllers, switching valve, and FTIR spectrometer from one front panel.
+
+![Front panel of Experiment_Control_update.vi](docs/front-panel.png)
+
+## Background: modulation excitation spectroscopy
+
+Under reaction conditions, the spectrum of a working catalyst contains many
+overlapping signals, and most of them may come from species that take no part in
+the reaction. In MES, one reaction condition, such as the concentration of a
+reactant, is changed periodically while time-resolved spectra are collected.
+Species that respond to the change vary at the same frequency, while spectator
+species stay constant.
+
+Phase-sensitive detection (PSD) then extracts the part of the signal that varies
+at that frequency. This reduces noise, separates active species from spectators,
+and gives kinetic information [1-3].
+
+MES depends on gas changes that are regular and well timed relative to the
+spectra, which is why this program controls the gas flow, valve, and FTIR
+together. It does not perform PSD; that is done separately on the collected
+spectra.
+
+## Features
 
 - **Mass flow controllers (Alicat):** read data from multiple devices on one serial line, select gases, and write setpoints manually or automatically by step
+- **Concentration modulation:** alternate a selected controller between *High Conc* and *Low Conc* at a set *Interval*, with a second controller supplying balance gas to hold the *Total Flow Rate*
 - **Switching valve:** switch between the *Pretreat* and *Reaction* positions over a separate COM port
 - **FTIR spectrometer:** send commands and show the response
 - **Error log:** timestamp, source, and code for errors in the current session
@@ -28,6 +53,12 @@ A LabVIEW VI for running gas-flow experiments from one front panel. It combines:
 4. Tick the device IDs to include, then run the VI.
 
 Test with safe gases and flow rates before using it in a real experiment.
+
+## References
+
+1. Müller, P.; Hermans, I. Applications of Modulation Excitation Spectroscopy in Heterogeneous Catalysis. *Ind. Eng. Chem. Res.* **2017**, 56, 1123-1136. https://doi.org/10.1021/acs.iecr.6b04855
+2. Urakawa, A.; Bürgi, T.; Baiker, A. Sensitivity enhancement and dynamic behavior analysis by modulation excitation spectroscopy: Principle and application in heterogeneous catalysis. *Chem. Eng. Sci.* **2008**, 63, 4902-4909. https://doi.org/10.1016/j.ces.2007.06.009
+3. Baurecht, D.; Fringeli, U. P. Quantitative modulated excitation Fourier transform infrared spectroscopy. *Rev. Sci. Instrum.* **2001**, 72, 3782-3792. https://doi.org/10.1063/1.1400152
 
 ## Credits
 
