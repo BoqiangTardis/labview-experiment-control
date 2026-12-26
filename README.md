@@ -11,11 +11,13 @@ A LabVIEW VI for running gas-flow experiments from one front panel. It combines:
 
 - LabVIEW 2025 or later (the VIs were saved in version 25.x)
 - NI-VISA
-- `FTIR_Command.vi`, a custom sub-VI that is **not yet included** in this repository
+- For FTIR control: Bruker OPUS running on the same computer, with its HTTP command interface reachable at `http://localhost/OpusCommand.htm`
+- `curl.exe` (included with Windows 10 and 11)
 
 ## Contents
 
 - `Experiment_Control_update.vi`: the main program
+- `FTIR_Command.vi`: sends a command to OPUS and returns the response. Keep it in the same folder as the main program.
 - `Alicat LabVIEW 2014_2v1/Sub-VIs/`: the Alicat driver sub-VIs that the main program uses, directly or indirectly. The full driver library is available from [Alicat](https://www.alicat.com/labview).
 
 ## Usage
