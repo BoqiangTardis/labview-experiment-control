@@ -1,0 +1,4 @@
+* text=auto
+*.vi binary
+*.ctl binary
+*.png binary

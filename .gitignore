@@ -1,0 +1,9 @@
+# LabVIEW local/build files
+*.aliases
+*.lvlps
+builds/
+
+# Secrets and local data
+.env
+*.key
+*.tdms
