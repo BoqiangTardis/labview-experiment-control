@@ -1,0 +1,49 @@
+LabVIEW Experiment Control
+
+This repository contains original work by BoqiangTardis together with
+material from Alicat Scientific. The MIT License at the end of this file
+covers only the original work.
+
+Covered by the MIT License:
+
+  - FTIR_Command.vi
+  - The changes and additions made by BoqiangTardis to
+    Experiment_Control_update.vi
+  - README.md
+
+Not covered by the MIT License:
+
+  - Everything in the "Alicat LabVIEW 2014_2v1" folder
+  - The parts of Experiment_Control_update.vi that come from the Alicat
+    LabVIEW example program
+  - Alicat's name, logo and trademarks, including where they appear in the
+    front panel and in docs/front-panel.png
+
+The Alicat material belongs to Alicat Scientific and remains subject to its
+own terms. This license grants no rights to it. Because
+Experiment_Control_update.vi contains Alicat code, using, modifying or
+sharing that file as a whole also depends on Alicat's terms.
+
+------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 BoqiangTardis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

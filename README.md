@@ -65,3 +65,9 @@ Test with safe gases and flow rates before using it in a real experiment.
 Based on an example program from the Alicat Scientific LabVIEW drivers, with
 modifications. The included driver sub-VIs are from Alicat LabVIEW Drivers 2v1.
 Alicat's original code, name, and logo belong to Alicat Scientific.
+
+## License
+
+The original work in this repository is available under the MIT License: `FTIR_Command.vi`, this README, and the author's own changes to `Experiment_Control_update.vi`.
+
+The Alicat material is **not** covered: the `Alicat LabVIEW 2014_2v1` folder, the parts of `Experiment_Control_update.vi` that come from the Alicat example program, and Alicat's name and logo. It remains subject to Alicat Scientific's own terms. See [LICENSE](LICENSE) for details.
